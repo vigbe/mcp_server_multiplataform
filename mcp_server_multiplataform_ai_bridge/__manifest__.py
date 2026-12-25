@@ -17,7 +17,7 @@ Each bridge action explicitly verifies user permissions and ACLs, ensuring that
 even though ``ai_mcp`` runs tools with ``sudo()``, calls are strictly bounded to the
 actual caller's rights and policy.
     """,
-    "author": "vicbas.com",
+    "author": "Victor Bastías Escobar",
     "website": "https://vicbas.com",
     "category": "Tools",
     "version": "20.0.1.0.0",

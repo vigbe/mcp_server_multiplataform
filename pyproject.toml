@@ -9,7 +9,7 @@ description = "MCP server for Odoo: operate every installed module and the invoi
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
-authors = [{ name = "vicbas.com" }]
+authors = [{ name = "Victor Bastías Escobar" }]
 keywords = ["mcp", "odoo", "erp", "model-context-protocol", "ai", "invoicing"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
