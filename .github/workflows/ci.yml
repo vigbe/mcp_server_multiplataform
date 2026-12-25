@@ -52,7 +52,7 @@ jobs:
       - name: Check the structure of the Odoo modules
         run: >
           uv run odoo-mcp-multiplat check-odoo-module
-          mcp_server_multiplataform mcp_server_multiplataform_ai_bridge
+          mcp_server_multiplataform
 
       - name: Build the distribution
         run: uv build

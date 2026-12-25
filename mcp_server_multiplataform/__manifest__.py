@@ -18,7 +18,7 @@ Works on Odoo 18, 19 and 20, Community and Enterprise.
     "author": "vicbas.com",
     "website": "https://vicbas.com",
     "category": "Tools",
-    "version": "1.0.0",
+    "version": "18.0.1.0.0",
     "depends": ["base"],
     "data": [
         "security/security.xml",
