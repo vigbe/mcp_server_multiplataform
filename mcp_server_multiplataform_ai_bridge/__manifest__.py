@@ -20,7 +20,7 @@ actual caller's rights and policy.
     "author": "vicbas.com",
     "website": "https://vicbas.com",
     "category": "Tools",
-    "version": "1.0.0",
+    "version": "20.0.1.0.0",
     "depends": ["mcp_server_multiplataform", "ai_mcp"],
     "data": [
         "data/ai_tool_data.xml",
